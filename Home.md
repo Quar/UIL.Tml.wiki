@@ -28,7 +28,7 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 * Risk-oriented optimization solver
 
 
-## Quick navigation
+## Quick Navigation
 
 | Quick Start Guide | Role-playing    | Documentations  | About and FAQ   |
 |:-----------------:|:---------------:|:---------------:|:---------------:|
@@ -36,7 +36,7 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 | Guide to download, install, uninstall or upgrade  | Role-playing as a decision maker, a financial analyst, or a modeler | Learning documents for decision makers, financial analysts, and modelers | About Utility Investment Library, and frequently asked questions |
 
 
-## Stay in touch
+## Stay in Touch
 
 Check out our [Issue Tracker][issuetracker] page to keep in touch.
 
