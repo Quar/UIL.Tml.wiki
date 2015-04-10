@@ -29,7 +29,7 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 
 | Quick Start Guide | Role-playing    | Documentations  | About and FAQ   |
 |:-----------------:|:---------------:|:---------------:|:---------------:|
-| ![icn.setup][wiki.quickstart] | ![icn.role][wiki.role] | ![icn.doc][wiki.doc] | ![icn.faq][wiki.faq] |
+| [![icn.setup]][wiki.quickstart] | [![icn.role]][wiki.role] | [![icn.doc]][wiki.doc] | [![icn.faq]][wiki.faq] |
 | Guide to download, install, uninstall or upgrade  | Role-playing as a decision maker, a financial analyst, or a modeler | Learning documents for decision makers, financial analysts, and modelers | About Utility Investment Library, and frequently asked questions |
 
 
