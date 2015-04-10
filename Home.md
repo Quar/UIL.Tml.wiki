@@ -51,7 +51,7 @@ Check out our [Issue Tracker][issuetracker] page to keep in touch.
 [icn.doc]: /Quar/utilityinvest.tml/wiki/image/icn.doc.png
 [issuetracker]: https://bitbucket.org/Quar/utilityinvest.tml/issues
 [issuetracker.new]: /Quar/utilityinvest.tml/wiki/new
-[wiki.quickstart]: /Quar/utilityinvest.tml/wiki/Setup%20Guide.md
+[wiki.quickstart]: /Quar/utilityinvest.tml/wiki/Quick%20Start%20Guide.md
 [wiki.role]: /Quar/utilityinvest.tml/wiki/Role-playing.md
 [wiki.doc]: /Quar/utilityinvest.tml/wiki/Documentation.md
 [wiki.faq]: /Quar/utilityinvest.tml/wiki/About%20and%20FAQ.md
