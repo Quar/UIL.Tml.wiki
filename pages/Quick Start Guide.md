@@ -42,10 +42,13 @@
 
     ![change both the "Model name" and "Java package"][img.quickstart.saveas2.png]
 
-4. Double click "Main" to make sure it is currently active in the canvas.
+4. **Double-click** "Main" to make sure it is currently active in the canvas.
 5. Switch to "Palette" and active the UIL library.
 6. Drag module "Thermal Plant" into canvus, right between the existing two thermal plants.
-7. Double click on port "toEnv" of the new dragged "Thermal Plant" and link it to the "toPlants" port of "economicEnvironment"
+7. **Double-click** on port "toEnv" of the new "Thermal Plant" and link it to the "toPlants" port of "economicEnvironment"
+
+    ![(animation - how to link)][gif.howtolink]
+
 8. Similarly connect "toGrid" port of "Thermal Plant" to "fromPlants" of "powerGrid".
 9. It almost done! Now we will click on the "Thermal Plant" icon, and fill-in the parameters.
 
@@ -108,5 +111,6 @@
 [url.anylogic]: http://www.anylogic.com/downloads
 
 [gif.howtoinstall]: /Quar/utilityinvest.tml/wiki/images/howtoinstall.gif
+[gif.howtolink]: /Quar/utilityinvest.tml/wiki/images/howtolink.gif
 
 [ext.anylogic]: https://en.wikipedia.org/wiki/AnyLogic
