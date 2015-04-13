@@ -1,4 +1,5 @@
 [(back to **Home**)](/Quar/utilityinvest.tml/wiki/Home)
+[(back to **Quick Start Guide**)](/Quar/utilityinvest.tml/wiki/pages/Quick%20Start%20Guide.md)
 
 ** Table of Content **
 
@@ -13,7 +14,7 @@
 
 ## Install UIL
 
-Before installing UIL, please ensure you have got [AnyLogic][url.anylogic] (Version >= 7.1.2) running.
+Before installing UIL, please ensure you have got AnyLogic (Version >= 7.1.2) running.
 
 ![How to Install][gif.howtoinstall]
 
@@ -29,5 +30,5 @@ Before installing UIL, please ensure you have got [AnyLogic][url.anylogic] (Vers
 
 [url.anylogic]: http://www.anylogic.com/downloads
 [jar.uil]: /Quar/utilityinvest.tml/downloads/UtilityInvestLibrary.jar
-[gif.howtoinstall]: /Quar/utilityinvest.tml/wiki/image/howtoinstall.gif
-[gif.howtouninstall]: /Quar/utilityinvest.tml/wiki/image/howtouninstall.gif
+[gif.howtoinstall]: /Quar/utilityinvest.tml/wiki/images/howtoinstall.gif
+[gif.howtouninstall]: /Quar/utilityinvest.tml/wiki/images/howtouninstall.gif

@@ -33,7 +33,7 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 | Quick Start Guide | Role-playing    | Documentations  | About and FAQ   |
 |:-----------------:|:---------------:|:---------------:|:---------------:|
 | [![icn.setup][]][wiki.quickstart] | [![icn.role][]][wiki.role] | [![icn.doc][]][wiki.doc] | [![icn.faq][]][wiki.faq] |
-| Guide to download, install, uninstall or upgrade  | Role-playing as a decision maker, a financial analyst, or a modeler | Learning documents for decision makers, financial analysts, and modelers | About Utility Investment Library, and frequently asked questions |
+| A complete guide to getting started! | Role-playing as a decision maker, a financial analyst, or a modeler | Comprehensive help documents | About Utility Investment Library, and frequently asked questions |
 
 
 ## Stay in Touch
@@ -45,14 +45,14 @@ Check out our [Issue Tracker][issuetracker] page to keep in touch.
 
 
 
-[uil.sysview]: /Quar/utilityinvest.tml/wiki/image/uil.systemview.png
-[icn.setup]: /Quar/utilityinvest.tml/wiki/image/icn.setup.png
-[icn.role]: /Quar/utilityinvest.tml/wiki/image/icn.role.png
-[icn.faq]: /Quar/utilityinvest.tml/wiki/image/icn.faq.png
-[icn.doc]: /Quar/utilityinvest.tml/wiki/image/icn.doc.png
+[uil.sysview]: /Quar/utilityinvest.tml/wiki/images/uil.systemview.png
+[icn.setup]: /Quar/utilityinvest.tml/wiki/images/icn.setup.png
+[icn.role]: /Quar/utilityinvest.tml/wiki/images/icn.role.png
+[icn.faq]: /Quar/utilityinvest.tml/wiki/images/icn.faq.png
+[icn.doc]: /Quar/utilityinvest.tml/wiki/images/icn.doc.png
 
-[issuetracker]: https://bitbucket.org/Quar/utilityinvest.tml/issues
-[issuetracker.new]: /Quar/utilityinvest.tml/wiki/new
+[issuetracker]: /Quar/utilityinvest.tml/issues
+[issuetracker.new]: /Quar/utilityinvest.tml/issues/new
 
 [wiki.quickstart]: /Quar/utilityinvest.tml/wiki/pages/Quick%20Start%20Guide.md
 [wiki.role]: /Quar/utilityinvest.tml/wiki/pages/Role-playing.md
