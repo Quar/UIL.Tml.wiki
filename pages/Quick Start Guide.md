@@ -34,7 +34,9 @@
 1. If you were wondering why "standing on the shoulders of darwfs", this simply because the sample in previous section is not a "giant" per se, with UIL we could produce [more powerful simulation models][wiki.doc]. But to get our feet wet, we will stand on the shoulders of dwarfs for now!
 2. Let's create a new model based on the sample model by use "*Saving As*", to do so, right click on the model, and then choose "Save As ..." ![(Use "Save As" to create a new model based on current model)][img.quickstart.saveas.png]
 3. We recommend to change both the "Model name" and "Java package" (such that you can open both models at the same time for comparison)
-![change both the "Model name" and "Java package"][img.quickstart.saveas2.png]
+
+    ![change both the "Model name" and "Java package"][img.quickstart.saveas2.png]
+
 4. Double click "Main" to make sure it is currently active in the canvas.
 5. Switch to "Palette" and active the UIL library.
 6. Drag module "Thermal Plant" into canvus, right between the existing two thermal plants.
