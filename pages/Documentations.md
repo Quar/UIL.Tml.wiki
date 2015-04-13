@@ -22,4 +22,4 @@
 
 
 
-[wiki.setup]: /Quar/utilityinvest.tml/wiki/Setup%20Guide.md
+[wiki.setup]: /Quar/utilityinvest.tml/wiki/pages/Setup%20Guide.md

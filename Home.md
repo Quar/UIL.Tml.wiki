@@ -54,11 +54,11 @@ Check out our [Issue Tracker][issuetracker] page to keep in touch.
 [issuetracker]: https://bitbucket.org/Quar/utilityinvest.tml/issues
 [issuetracker.new]: /Quar/utilityinvest.tml/wiki/new
 
-[wiki.quickstart]: /Quar/utilityinvest.tml/wiki/Quick%20Start%20Guide.md
-[wiki.role]: /Quar/utilityinvest.tml/wiki/Role-playing.md
-[wiki.doc]: /Quar/utilityinvest.tml/wiki/Documentations.md
-[wiki.faq]: /Quar/utilityinvest.tml/wiki/About%20and%20FAQ.md
-[wiki.exceltml]: /Quar/utilityinvest.tml/wiki/Excel%20Template.md
+[wiki.quickstart]: /Quar/utilityinvest.tml/wiki/pages/Quick%20Start%20Guide.md
+[wiki.role]: /Quar/utilityinvest.tml/wiki/pages/Role-playing.md
+[wiki.doc]: /Quar/utilityinvest.tml/wiki/pages/Documentations.md
+[wiki.faq]: /Quar/utilityinvest.tml/wiki/pages/About%20and%20FAQ.md
+[wiki.exceltml]: /Quar/utilityinvest.tml/wiki/pages/Excel%20Template.md
 
 [ext.sd]: https://en.wikipedia.org/wiki/System_dynamics
 [ext.abm]: https://en.wikipedia.org/wiki/Agent-based_model
