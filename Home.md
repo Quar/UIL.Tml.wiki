@@ -12,9 +12,9 @@
 
 Utility Investment Library (UIL) is an [AnyLogic][ext.anylogic] library supports decision making for electric utility expansion. UIL provides a framework to automate [Integrated Resource Plan (IRP)][ext.irp] and perform prestigious statistical inferences for risk analysis.
 
-The Integrated Resource Plan (IRP) approach is, as the cost of its powerfulness and comprehensiveness, expectedly resources consuming. Utilities need to enumerate and evaluate all existing and plausible resource options to meet regulations, hereby great efforts are made repeatedly to integrate numerous data into an ultimate financial model for several rounds of modifications.
+The Integrated Resource Plan (IRP) approach is, as a cost of its powerfulness and comprehensiveness, expectedly resources consuming. Utilities need to enumerate and evaluate all existing and potential resource options to meet regulations, hereby great efforts are made to repeatedly integrate numerous data into an ultimate financial model throughout rounds of modifications.
 
-This level of complexity can be greatly reduced with UIL. Its role-playing design breakdown works of IRP into three domains according to required specialties, which allows collaborators work in parallel and reuse of existing pieces. The automation UIL provided can also learn and reapply calculations of existing datasets onto new datasets to save efforts of repeated works.
+This level of complexity can be greatly reduced with UIL. Its role-playing design breaks down works of IRP into three domains according to required specialties. This breakdown allows collaborators to work in parallel and reuse existing pieces. The UIL automation can learn and reapply calculations of existing datasets onto new one to alleviate pains of repeated works.
 
 
 ## Key Features

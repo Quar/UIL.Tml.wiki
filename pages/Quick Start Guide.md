@@ -26,17 +26,17 @@
 
     ![(Result of the sample mod el)][img.quickstart.result.png]
 
-6. Finally, we will stop the simulation ![(click the red square)][img.quickstart.stop.png], and close the presentation window.
+6. Finally, let's stop the simulation ![(click the red square)][img.quickstart.stop.png], and close the presentation window.
 7. To view the generated output, we have to open the folder containing our model, and here is the shortcut: right click on the model, and then choose "Open Model Folder". 
 
     ![("Open Model Folder" shortcut)][img.quickstart.opendir.png]
 
-8. The new generated Folder "*experiments*" contains simulation results ordered by simulation name. For example, under folder "Simulation", we have images captured visualizations and Excel spreadsheet recorded financial positions over time.
+8. The newly generated Folder "*experiments*" contains simulation results ordered by simulation name. For example, under folder "Simulation", we have images captured visualizations and Excel spreadsheet recorded financial positions over time.
 
 
 ## Standing on The Shoulders of Dwarfs -- Let 's Improve The Sample
 
-1. If you were wondering why "standing on the shoulders of darwfs", this simply because the sample in previous section is not a "giant" per se, with UIL we could produce [more powerful simulation models][wiki.doc]. But to get our feet wet, we will stand on the shoulders of dwarfs for now!
+1. If you were wondering why "standing on the shoulders of darwfs", this simply because the sample in previous section is not a "giant" per se, with UIL we could produce [more powerful simulation models][wiki.doc]. But to get our feet wet, we will stand on the shoulders of dwarfs for now ...
 2. Let's create a new model based on the sample model by use "*Saving As*", to do so, right click on the model, and then choose "Save As ..." ![(Use "Save As" to create a new model based on current model)][img.quickstart.saveas.png]
 3. We recommend to change both the "Model name" and "Java package" (such that you can open both models at the same time for comparison)
 
@@ -50,7 +50,7 @@
     ![(animation - how to link)][gif.howtolink]
 
 8. Similarly connect "toGrid" port of "Thermal Plant" to "fromPlants" of "powerGrid".
-9. It almost done! Now we will click on the "Thermal Plant" icon, and fill-in the parameters.
+9. It is almost done! Now we will click on the "Thermal Plant" icon, and fill-in the parameters.
 
 | Parameter Name | Value |
 |:--------------:|:-----:|
