@@ -13,7 +13,7 @@
 2. [Download Utiilty Investment Library (UIL)][jar.uil]
 3. Open AnyLogic and follow the animation to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
 
-![How to Install][gif.howtoinstall]
+    ![How to Install][gif.howtoinstall]
 
 
 ## Whet Your Appetite -- A Sample
@@ -23,9 +23,14 @@
 3. Right click ![*Simulation : Main*][img.quickstart.sim.png] and choose ![*Run*][img.quickstart.run.png] in the pop-up menu.
 4. Click ![*Run*][img.quickstart.run2.png] in the [presentation window][wiki.anylogic101]. Now simulation is running, UIL presents simulated utility investment scenario with a default speed of 250 times of the realtime. [You can pause, speed-up or slow-down the presentation for optimal observation][wiki.anylogic101].
 5. Here we may want to get the result as soon as possible, so we click ![*Toggle real/virtual time mode*][img.quickstart.vtime.png] to make our simulation "full speed ahead".
-![(Result of the sample mod el)][img.quickstart.result.png]
+
+    ![(Result of the sample mod el)][img.quickstart.result.png]
+
 6. Finally, we will stop the simulation ![(click the red square)][img.quickstart.stop.png], and close the presentation window.
-7. To view the generated output, we have to open the folder containing our model, and here is the shortcut: right click on the model, and then choose "Open Model Folder". ![("Open Model Folder" shortcut)][img.quickstart.opendir.png]
+7. To view the generated output, we have to open the folder containing our model, and here is the shortcut: right click on the model, and then choose "Open Model Folder". 
+
+    ![("Open Model Folder" shortcut)][img.quickstart.opendir.png]
+
 8. The new generated Folder "*experiments*" contains simulation results ordered by simulation name. For example, under folder "Simulation", we have images captured visualizations and Excel spreadsheet recorded financial positions over time.
 
 
@@ -65,7 +70,8 @@
     - clear the current filled text
     - from the menu bar, choose *Choose Probability Distribution*
     - we will now choose truncated normal distribution, with "min=-0.5, max=0.5, shift=0.1, stretch=0.2"
-![(AnyLogic's wizard to choose probability distribution)][img.quickstart.probdist.png]
+
+    ![(AnyLogic's wizard to choose probability distribution)][img.quickstart.probdist.png]
 
 * [Download our improved sample][wiki.samples.sampleimproved] to double-check.
 
