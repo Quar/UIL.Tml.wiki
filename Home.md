@@ -10,7 +10,7 @@
 
 ## Welcome
 
-Utility Investment Library (UIL) is an [AnyLogic][ext.anylogic] library supports decision making for electric utility expansion. UIL provides a framework to automate [Integrated Resource Plan (IRP)][url.irp] and perform prestigious statistical inferences for risk analysis.
+Utility Investment Library (UIL) is an [AnyLogic][ext.anylogic] library supports decision making for electric utility expansion. UIL provides a framework to automate [Integrated Resource Plan (IRP)][ext.irp] and perform prestigious statistical inferences for risk analysis.
 
 The Integrated Resource Plan (IRP) approach is, as the cost of its powerfulness and comprehensiveness, expectedly resources consuming. Utilities need to enumerate and evaluate all existing and plausible resource options to meet regulations, hereby great efforts are made repeatedly to integrate numerous data into an ultimate financial model for several rounds of modifications.
 
@@ -23,8 +23,8 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 * What-if scenarios
 * [Monte Carlo risk analysis][ext.mc]
 * Accept financial models specified in Excel
-* Allow embedding [System Dynamics (SD)][ext.sd] models of, for example, [demand elasticity][ext.ped]
-* Allow embedding [Agent-based (ABM)][ext.abm] models of, for example, [Demand Side Management (DSM)][ext.dsm]
+* Allow embedding [System Dynamics (SD) models][ext.sd] of, for example, [demand elasticity][ext.ped]
+* Allow embedding [Agent-based (ABM) models][ext.abm] of, for example, [Demand Side Management (DSM)][ext.dsm]
 * Risk-oriented optimization solver
 
 
@@ -56,7 +56,7 @@ Check out our [Issue Tracker][issuetracker] page to keep in touch.
 
 [wiki.quickstart]: /Quar/utilityinvest.tml/wiki/Quick%20Start%20Guide.md
 [wiki.role]: /Quar/utilityinvest.tml/wiki/Role-playing.md
-[wiki.doc]: /Quar/utilityinvest.tml/wiki/Documentation.md
+[wiki.doc]: /Quar/utilityinvest.tml/wiki/Documentations.md
 [wiki.faq]: /Quar/utilityinvest.tml/wiki/About%20and%20FAQ.md
 [wiki.exceltml]: /Quar/utilityinvest.tml/wiki/Excel%20Template.md
 
