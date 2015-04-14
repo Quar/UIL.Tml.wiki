@@ -7,6 +7,8 @@
 -----------
 
 
+*If you cannot see images, try to refresh the webpage, it will work!*
+
 ## Download and Install
 
 1. Utility Investment Library (UIL) requires a runnable [AnyLogic][url.anylogic] (Version >= 7.1.2) to work, for those new to AnyLogic, check our [AnyLogic 101][wiki.anylogic101] to get started.
