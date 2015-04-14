@@ -81,7 +81,7 @@
 
     ![(AnyLogic's wizard to choose probability distribution)][img.quickstart.probdist.png]
 
-* [Download our improved sample][wiki.samples.sampleimproved] to double-check.
+11. [Download our improved sample][wiki.samples.sampleimproved] to double-check.
 
 
 ## What's next?
