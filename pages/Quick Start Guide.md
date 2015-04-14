@@ -57,22 +57,22 @@
 8. Similarly connect "toGrid" port of "Thermal Plant" to "fromPlants" of "powerGrid".
 9. It is almost done! Now we will click on the "Thermal Plant" icon, and fill-in the parameters.
 
-| Parameter Name | Value |
-|:--------------:|:-----:|
-| Overwrite Previous Output | FALSE (unchecked) |
-| Manual Planning | TRUE (checked) |
-| Start Building Time | "2015-09-01" |
-| Plant Name | "Thermal-002" |
-| Plant Size | 80 |
-| Lifetime | 30 |
-| Heat Rate | 0.95E6 |
-| Fuel -- Energy Content | 3.86E4 |
-| Fuel -- Marginal Cost |  0.674 |
-| Operations and Maintenance -- Fixed Cost | 0.8E6 |
-| Operations and Maintenance -- Marginal Cost | 5.32 |
-| Plant Initial Status | Candidate |
-| Construction Cost | 170E6 |
-| Est. Total Construction Time | 4 |
+    | Parameter Name | Value |
+    |:--------------:|:-----:|
+    | Overwrite Previous Output | FALSE (unchecked) |
+    | Manual Planning | TRUE (checked) |
+    | Start Building Time | "2015-09-01" |
+    | Plant Name | "Thermal-002" |
+    | Plant Size | 80 |
+    | Lifetime | 30 |
+    | Heat Rate | 0.95E6 |
+    | Fuel -- Energy Content | 3.86E4 |
+    | Fuel -- Marginal Cost |  0.674 |
+    | Operations and Maintenance -- Fixed Cost | 0.8E6 |
+    | Operations and Maintenance -- Marginal Cost | 5.32 |
+    | Plant Initial Status | Candidate |
+    | Construction Cost | 170E6 |
+    | Est. Total Construction Time | 4 |
  
 10. To update estimations on economic evnvironment, let us change the *Escalation Rate -- Fuel* to another distribution:
     - clear the current filled text
