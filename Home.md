@@ -35,7 +35,10 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 | Quick Start Guide | Role-playing    | Documentations  | About and FAQ   |
 |:-----------------:|:---------------:|:---------------:|:---------------:|
 | [![icn.setup][]][wiki.quickstart] | [![icn.role][]][wiki.role] | [![icn.doc][]][wiki.doc] | [![icn.faq][]][wiki.faq] |
-| A complete guide to getting started! | Role-playing as a decision maker, a financial analyst, or a modeler | Comprehensive help documents | About Utility Investment Library, and frequently asked questions |
+| **Download and getting started!** | Role-playing as a decision maker, a financial analyst, or a modeler | Comprehensive help documents | About Utility Investment Library, and frequently asked questions |
+
+
+## [Download UIL][wiki.quickstart]
 
 
 ## Stay in Touch
@@ -56,6 +59,7 @@ Check out our [Issue Tracker][issuetracker] page to keep in touch.
 [issuetracker]: /Quar/utilityinvest.tml/issues
 [issuetracker.new]: /Quar/utilityinvest.tml/issues/new
 
+[wiki.quickstart]: /Quar/utilityinvest.tml/wiki/pages/Quick%20Start%20Guide#markdown-download-and-install
 [wiki.quickstart]: /Quar/utilityinvest.tml/wiki/pages/Quick%20Start%20Guide.md
 [wiki.role]: /Quar/utilityinvest.tml/wiki/pages/Role-playing.md
 [wiki.doc]: /Quar/utilityinvest.tml/wiki/pages/Documentations.md
