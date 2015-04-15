@@ -38,7 +38,7 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 | **Download and getting started!** | Role-playing as a decision maker, a financial analyst, or a modeler | Comprehensive help documents | About Utility Investment Library, and frequently asked questions |
 
 
-## [Download UIL][wiki.quickstart]
+## [Download UIL][jar.uil]
 
 
 ## Stay in Touch
@@ -49,6 +49,8 @@ Check out our [Issue Tracker][issuetracker] page to keep in touch.
 * Having suggestions? [Let us know!][issuetracker.new]
 
 
+
+[jar.uil]: /Quar/utilityinvest.tml/downloads/UtilityInvestLibrary.jar
 
 [uil.sysview]: /Quar/utilityinvest.tml/wiki/images/uil.systemview.png
 [icn.setup]: /Quar/utilityinvest.tml/wiki/images/icn.setup.png
