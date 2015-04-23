@@ -61,12 +61,12 @@ Check out our [Issue Tracker][issuetracker] page to keep in touch.
 [issuetracker]: /Quar/uil.tml/issues
 [issuetracker.new]: /Quar/uil.tml/issues/new
 
-[wiki.quickstart]: /Quar/uil.tml/wiki/wikiQuick%20Start%20Guide#markdown-download-and-install
-[wiki.quickstart]: /Quar/uil.tml/wiki/wikiQuick%20Start%20Guide.md
-[wiki.role]: /Quar/uil.tml/wiki/wiki/Role-playing.md
-[wiki.doc]: /Quar/uil.tml/wiki/wiki/Documentations.md
-[wiki.faq]: /Quar/uil.tml/wiki/wiki/About%20and%20FAQ.md
-[wiki.exceltml]: /Quar/uil.tml/wiki/wikiExcel%20Template.md
+[wiki.quickstart]: /Quar/uil.tml/wiki/Quick%20Start%20Guide#markdown-download-and-install
+[wiki.quickstart]: /Quar/uil.tml/wiki/Quick%20Start%20Guide.md
+[wiki.role]: /Quar/uil.tml/wiki/Role-playing.md
+[wiki.doc]: /Quar/uil.tml/wiki/Documentations.md
+[wiki.faq]: /Quar/uil.tml/wiki/About%20and%20FAQ.md
+[wiki.exceltml]: /Quar/uil.tml/wiki/Excel%20Template.md
 
 [ext.sd]: https://en.wikipedia.org/wiki/System_dynamics
 [ext.abm]: https://en.wikipedia.org/wiki/Agent-based_model
