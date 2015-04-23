@@ -11,7 +11,6 @@
 -----
 
 
-
 <a name="Welcome"/>
 ## Welcome
 
@@ -37,10 +36,10 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 <a name="QuickNavigation"/>
 ## Quick Navigation
 
-| Quick Start Guide | Role-playing    | Documentations  | About and FAQ   |
-|:-----------------:|:---------------:|:---------------:|:---------------:|
-| [![icn.setup][]][wiki.quickstart] | [![icn.role][]][wiki.role] | [![icn.doc][]][wiki.doc] | [![icn.faq][]][wiki.faq] |
-| Setup and creat first model with UIL | As a decision maker, a financial analyst, or a modeler | Comprehensive help documents | Frequently asked questions |
+| Quick Start Guide | Role-playing    | Documentations  |
+|:-----------------:|:---------------:|:---------------:|
+| [![icn.setup][]][wiki.quickstart] | [![icn.role][]][wiki.role] | [![icn.doc][]][wiki.doc] |
+| Setup and creat first model with UIL | As a decision maker, a financial analyst, or a modeler | Comprehensive help documents |
 
 
 <a name="DownloadUIL"/>
@@ -50,7 +49,9 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 <a name="StayinTouch"/>
 ## Stay in Touch
 
-Check out our [Issue Tracker][issuetracker] page to keep in touch.
+Find answers to [frequently asked questions][wiki.faq].
+
+Check out our [Issue Tracker][issuetracker] page to help up improve.
 
 * Find Bugs? [Help us catch it!][issuetracker.new]
 * Having suggestions? [Let us know!][issuetracker.new]
