@@ -4,8 +4,8 @@
     <a href="#Welcome">Welcome</a> | 
     <a href="#KeyFeatures">Key Features</a> | 
     <a href="#QuickNavigation">Quick Navigation</a> | 
-    <a href="DownloadUIL">Download UIL</a> | 
-    <a href="StayinTouch">Stay in Touch</a> 
+    <a href="#DownloadAndInstall">Download and Install</a> | 
+    <a href="#StayinTouch">Stay in Touch</a> 
 </div>
 
 -----
@@ -42,8 +42,14 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 | Setup and creat first model with UIL | As a decision maker, a financial analyst, or a modeler | Comprehensive help documents |
 
 
-<a name="DownloadUIL"/>
-## [Download UIL][jar.uil]
+<a name="DownloadAndInstall"/>
+## Download and Install
+
+Utility Investment Library (UIL) requires a runnable [AnyLogic][ext.anylogic] (Version >= 7.1.2) to work, for those new to AnyLogic, check our [AnyLogic 101][wiki.anylogic101] to get started.
+
+1. [Download AnyLogic Personal Learning Edition (PLE)][url.anylogic]
+2. [Download Utiilty Investment Library (UIL)][jar.uil]
+3. Open AnyLogic and follow the [Setup Guide][wiki.setup.install] to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
 
 
 <a name="StayinTouch"/>
@@ -58,6 +64,7 @@ Check out our [Issue Tracker][issuetracker] page to help up improve.
 
 
 
+[url.anylogic]: http://www.anylogic.com/downloads
 [jar.uil]: /Quar/uil.tml/downloads/UtilityInvestLibrary.jar
 
 [uil.sysview]: /Quar/uil.tml/wiki/images/uil.systemview.png
@@ -69,12 +76,13 @@ Check out our [Issue Tracker][issuetracker] page to help up improve.
 [issuetracker]: /Quar/uil.tml/issues
 [issuetracker.new]: /Quar/uil.tml/issues/new
 
-[wiki.quickstart]: /Quar/uil.tml/wiki/Quick%20Start%20Guide#markdown-download-and-install
-[wiki.quickstart]: /Quar/uil.tml/wiki/Quick%20Start%20Guide
+[wiki.setup.install]: /Quar/UIL.TML/wiki/Setup-Guide#install-uil
+[wiki.setup.upgrade]: /Quar/UIL.TML/wiki/Setup-Guide#upgrade-uil
+[wiki.quickstart]: /Quar/uil.tml/wiki/Quick-Start-Guide
 [wiki.role]: /Quar/uil.tml/wiki/Role-playing
 [wiki.doc]: /Quar/uil.tml/wiki/Documentations
-[wiki.faq]: /Quar/uil.tml/wiki/About%20and%20FAQ
-[wiki.exceltml]: /Quar/uil.tml/wiki/Excel%20Template
+[wiki.faq]: /Quar/uil.tml/wiki/About-and-FAQ
+[wiki.exceltml]: /Quar/uil.tml/wiki/Excel-Template
 
 [ext.sd]: https://en.wikipedia.org/wiki/System_dynamics
 [ext.abm]: https://en.wikipedia.org/wiki/Agent-based_model
