@@ -1,6 +1,12 @@
 ![Utility Investment Library System View][uil.sysview]
 
-<div align="center"> <a href="#Welcome">Welcome</a> | <a href="#KeyFeatures">Key Features</a> | <a href="#QuickNavigation">Quick Navigation</a> | <a href="DownloadUIL">Download UIL</a> | <a href="StayinTouch">Stay in Touch</a> </div>
+<div align="center">
+    <a href="#Welcome">Welcome</a> | 
+    <a href="#KeyFeatures">Key Features</a> | 
+    <a href="#QuickNavigation">Quick Navigation</a> | 
+    <a href="DownloadUIL">Download UIL</a> | 
+    <a href="StayinTouch">Stay in Touch</a> 
+</div>
 
 -----
 
@@ -34,7 +40,7 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 | Quick Start Guide | Role-playing    | Documentations  | About and FAQ   |
 |:-----------------:|:---------------:|:---------------:|:---------------:|
 | [![icn.setup][]][wiki.quickstart] | [![icn.role][]][wiki.role] | [![icn.doc][]][wiki.doc] | [![icn.faq][]][wiki.faq] |
-| **Download and getting started!** | Role-playing as a decision maker, a financial analyst, or a modeler | Comprehensive help documents | About Utility Investment Library, and frequently asked questions |
+| **Download and getting started!** | As a decision maker, a financial analyst, or a modeler | Comprehensive help documents | About UIL, and frequently asked questions |
 
 
 <a name="DownloadUIL"/>
