@@ -7,7 +7,7 @@
 
 *If you cannot see images, try to refresh the webpage, it will work!*
 
-![Utility Investment Library System View][uil.sysview]
+![[Utility Investment Library System View][uil.sysview]
 
 
 ## Welcome
@@ -61,12 +61,12 @@ Check out our [Issue Tracker][issuetracker] page to keep in touch.
 [issuetracker]: /Quar/uil.tml/issues
 [issuetracker.new]: /Quar/uil.tml/issues/new
 
-[wiki.quickstart]: /Quar/uil.tml/wiki/pages/Quick%20Start%20Guide#markdown-download-and-install
-[wiki.quickstart]: /Quar/uil.tml/wiki/pages/Quick%20Start%20Guide.md
-[wiki.role]: /Quar/uil.tml/wiki/pages/Role-playing.md
-[wiki.doc]: /Quar/uil.tml/wiki/pages/Documentations.md
-[wiki.faq]: /Quar/uil.tml/wiki/pages/About%20and%20FAQ.md
-[wiki.exceltml]: /Quar/uil.tml/wiki/pages/Excel%20Template.md
+[wiki.quickstart]: /Quar/uil.tml/wiki/https://github.com/Quar/UIL.TML/wikiQuick%20Start%20Guide#markdown-download-and-install
+[wiki.quickstart]: /Quar/uil.tml/wiki/https://github.com/Quar/UIL.TML/wikiQuick%20Start%20Guide.md
+[wiki.role]: /Quar/uil.tml/wiki/https://github.com/Quar/UIL.TML/wikiRole-playing.md
+[wiki.doc]: /Quar/uil.tml/wiki/https://github.com/Quar/UIL.TML/wikiDocumentations.md
+[wiki.faq]: /Quar/uil.tml/wiki/https://github.com/Quar/UIL.TML/wikiAbout%20and%20FAQ.md
+[wiki.exceltml]: /Quar/uil.tml/wiki/https://github.com/Quar/UIL.TML/wikiExcel%20Template.md
 
 [ext.sd]: https://en.wikipedia.org/wiki/System_dynamics
 [ext.abm]: https://en.wikipedia.org/wiki/Agent-based_model
