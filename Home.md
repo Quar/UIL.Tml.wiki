@@ -1,15 +1,17 @@
-** Table of Content **
+**Table of Content**
 
-[TOC]
+* <a href="#Welcome">Welcome</a>
+* <a href="#Key Features">Key Features</a>
+* <a href="#Quick Navigation">Quick Navigation</a>
+* <a href="Download UIL">Download UIL</a>
+* <a href="Stay in Touch">Stay in Touch</a>
 
 -----------
 
 
-*If you cannot see images, try to refresh the webpage, it will work!*
+![Utility Investment Library System View][uil.sysview]
 
-![[Utility Investment Library System View][uil.sysview]
-
-
+<a name="Welcome"/>
 ## Welcome
 
 Utility Investment Library (UIL) is an [AnyLogic][ext.anylogic] library supports decision making for electric utility expansion. UIL provides a framework to automate [Integrated Resource Plan (IRP)][ext.irp] and perform prestigious statistical inferences for risk analysis.
@@ -19,6 +21,7 @@ The Integrated Resource Plan (IRP) approach is, as a cost of its powerfulness an
 This level of complexity can be greatly reduced with UIL. Its role-playing design breaks down works of IRP into three domains according to required specialties. This breakdown allows collaborators to work in parallel and reuse existing pieces. The UIL automation can learn and reapply calculations of existing datasets onto new one to alleviate pains of repeated works.
 
 
+<a name="Key Features"/>
 ## Key Features
 
 * [Role-playing deisgn][wiki.role]
@@ -30,6 +33,7 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 * Risk-oriented optimization solver
 
 
+<a name="Quick Navigation"/>
 ## Quick Navigation
 
 | Quick Start Guide | Role-playing    | Documentations  | About and FAQ   |
@@ -38,9 +42,11 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 | **Download and getting started!** | Role-playing as a decision maker, a financial analyst, or a modeler | Comprehensive help documents | About Utility Investment Library, and frequently asked questions |
 
 
+<a name="Download UIL"/>
 ## [Download UIL][jar.uil]
 
 
+<a name="Stay in Touch"/>
 ## Stay in Touch
 
 Check out our [Issue Tracker][issuetracker] page to keep in touch.
