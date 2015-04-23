@@ -40,7 +40,7 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 | Quick Start Guide | Role-playing    | Documentations  | About and FAQ   |
 |:-----------------:|:---------------:|:---------------:|:---------------:|
 | [![icn.setup][]][wiki.quickstart] | [![icn.role][]][wiki.role] | [![icn.doc][]][wiki.doc] | [![icn.faq][]][wiki.faq] |
-| Setup and creat first model with UIL | As a decision maker, a financial analyst, or a modeler | Comprehensive help documents | About UIL, and frequently asked questions |
+| Setup and creat first model with UIL | As a decision maker, a financial analyst, or a modeler | Comprehensive help documents | Frequently asked questions |
 
 
 <a name="DownloadUIL"/>
