@@ -50,23 +50,23 @@ Check out our [Issue Tracker][issuetracker] page to keep in touch.
 
 
 
-[jar.uil]: /Quar/utilityinvest.tml/downloads/UtilityInvestLibrary.jar
+[jar.uil]: /Quar/uil.tml/downloads/UtilityInvestLibrary.jar
 
-[uil.sysview]: /Quar/utilityinvest.tml/wiki/images/uil.systemview.png
-[icn.setup]: /Quar/utilityinvest.tml/wiki/images/icn.setup.png
-[icn.role]: /Quar/utilityinvest.tml/wiki/images/icn.role.png
-[icn.faq]: /Quar/utilityinvest.tml/wiki/images/icn.faq.png
-[icn.doc]: /Quar/utilityinvest.tml/wiki/images/icn.doc.png
+[uil.sysview]: /Quar/uil.tml/wiki/images/uil.systemview.png
+[icn.setup]: /Quar/uil.tml/wiki/images/icn.setup.png
+[icn.role]: /Quar/uil.tml/wiki/images/icn.role.png
+[icn.faq]: /Quar/uil.tml/wiki/images/icn.faq.png
+[icn.doc]: /Quar/uil.tml/wiki/images/icn.doc.png
 
-[issuetracker]: /Quar/utilityinvest.tml/issues
-[issuetracker.new]: /Quar/utilityinvest.tml/issues/new
+[issuetracker]: /Quar/uil.tml/issues
+[issuetracker.new]: /Quar/uil.tml/issues/new
 
-[wiki.quickstart]: /Quar/utilityinvest.tml/wiki/pages/Quick%20Start%20Guide#markdown-download-and-install
-[wiki.quickstart]: /Quar/utilityinvest.tml/wiki/pages/Quick%20Start%20Guide.md
-[wiki.role]: /Quar/utilityinvest.tml/wiki/pages/Role-playing.md
-[wiki.doc]: /Quar/utilityinvest.tml/wiki/pages/Documentations.md
-[wiki.faq]: /Quar/utilityinvest.tml/wiki/pages/About%20and%20FAQ.md
-[wiki.exceltml]: /Quar/utilityinvest.tml/wiki/pages/Excel%20Template.md
+[wiki.quickstart]: /Quar/uil.tml/wiki/pages/Quick%20Start%20Guide#markdown-download-and-install
+[wiki.quickstart]: /Quar/uil.tml/wiki/pages/Quick%20Start%20Guide.md
+[wiki.role]: /Quar/uil.tml/wiki/pages/Role-playing.md
+[wiki.doc]: /Quar/uil.tml/wiki/pages/Documentations.md
+[wiki.faq]: /Quar/uil.tml/wiki/pages/About%20and%20FAQ.md
+[wiki.exceltml]: /Quar/uil.tml/wiki/pages/Excel%20Template.md
 
 [ext.sd]: https://en.wikipedia.org/wiki/System_dynamics
 [ext.abm]: https://en.wikipedia.org/wiki/Agent-based_model

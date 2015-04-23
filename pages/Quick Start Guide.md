@@ -1,4 +1,4 @@
-[(back to **Home**)](/Quar/utilityinvest.tml/wiki/Home)
+[(back to **Home**)](/Quar/uil.tml/wiki/Home)
 
 ** Table of Content **
 
@@ -13,12 +13,14 @@
 
 1. Utility Investment Library (UIL) requires a runnable [AnyLogic][url.anylogic] (Version >= 7.1.2) to work, for those new to AnyLogic, check our [AnyLogic 101][wiki.anylogic101] to get started.
 2. [Download Utiilty Investment Library (UIL)][jar.uil]
-3. Open AnyLogic and follow the animation to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
+3. Open AnyLogic and follow 
+
+the animation to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
 
     ![How to Install][gif.howtoinstall]
 
 
-## Whet Your Appetite -- A Sample
+## Whet Your Appetite -- An Example
 
 1. [Download the Sample Model][wiki.samples.sample] and unzip.
 2. Load the model *UIL_Sample.alp* into AnyLogic (for Windows users, simply double-click the model file; for Mac/Linux users, press 'Command-O' and open the file via file chooser)
@@ -93,29 +95,29 @@
 
 
 
-[img.quickstart.sim.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.sim.png
-[img.quickstart.run.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.run.png
-[img.quickstart.run2.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.run2.png
-[img.quickstart.vtime.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.vtime.png
-[img.quickstart.result.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.result.png
-[img.quickstart.stop.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.stop.png
-[img.quickstart.opendir.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.opendir.png
-[img.quickstart.saveas.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.saveas.png
-[img.quickstart.saveas2.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.saveas2.png
-[img.quickstart.probdist.png]: /Quar/utilityinvest.tml/wiki/images/img.quickstart.probdist.png
+[img.quickstart.sim.png]: /Quar/uil.tml/wiki/images/img.quickstart.sim.png
+[img.quickstart.run.png]: /Quar/uil.tml/wiki/images/img.quickstart.run.png
+[img.quickstart.run2.png]: /Quar/uil.tml/wiki/images/img.quickstart.run2.png
+[img.quickstart.vtime.png]: /Quar/uil.tml/wiki/images/img.quickstart.vtime.png
+[img.quickstart.result.png]: /Quar/uil.tml/wiki/images/img.quickstart.result.png
+[img.quickstart.stop.png]: /Quar/uil.tml/wiki/images/img.quickstart.stop.png
+[img.quickstart.opendir.png]: /Quar/uil.tml/wiki/images/img.quickstart.opendir.png
+[img.quickstart.saveas.png]: /Quar/uil.tml/wiki/images/img.quickstart.saveas.png
+[img.quickstart.saveas2.png]: /Quar/uil.tml/wiki/images/img.quickstart.saveas2.png
+[img.quickstart.probdist.png]: /Quar/uil.tml/wiki/images/img.quickstart.probdist.png
 
-[wiki.anylogic101]: /Quar/utilityinvest.tml/wiki/pages/AnyLogic%20101%20for%20UIL%20users.md
-[wiki.setup.upgrade]: /Quar/utilityinvest.tml/wiki/pages/Setup%20Guide.md#markdown-header-uninstall-uil
-[wiki.samples.sample]: /Quar/utilityinvest.tml/wiki/samples/UIL_Sample.zip
-[wiki.samples.sampleimproved]: /Quar/utilityinvest.tml/wiki/samples/UIL_Sample_Improved.zip
-[wiki.doc]: /Quar/utilityinvest.tml/wiki/pages/Documentations.md
+[wiki.anylogic101]: /Quar/uil.tml/wiki/pages/AnyLogic%20101%20for%20UIL%20users.md
+[wiki.setup.upgrade]: /Quar/uil.tml/wiki/pages/Setup%20Guide.md#markdown-header-uninstall-uil
+[wiki.samples.sample]: /Quar/uil.tml/wiki/samples/UIL_Sample.zip
+[wiki.samples.sampleimproved]: /Quar/uil.tml/wiki/samples/UIL_Sample_Improved.zip
+[wiki.doc]: /Quar/uil.tml/wiki/pages/Documentations.md
 
 
-[jar.uil]: /Quar/utilityinvest.tml/downloads/UtilityInvestLibrary.jar
+[jar.uil]: /Quar/uil.tml/downloads/UtilityInvestLibrary.jar
 
 [url.anylogic]: http://www.anylogic.com/downloads
 
-[gif.howtoinstall]: /Quar/utilityinvest.tml/wiki/images/howtoinstall.gif
-[gif.howtolink]: /Quar/utilityinvest.tml/wiki/images/howtolink.gif
+[gif.howtoinstall]: /Quar/uil.tml/wiki/images/howtoinstall.gif
+[gif.howtolink]: /Quar/uil.tml/wiki/images/howtolink.gif
 
 [ext.anylogic]: https://en.wikipedia.org/wiki/AnyLogic
