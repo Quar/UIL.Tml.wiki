@@ -65,7 +65,7 @@ Check out our [Issue Tracker][issuetracker] page to help up improve.
 
 
 [url.anylogic]: http://www.anylogic.com/downloads
-[jar.uil]: /Quar/uil.tml/downloads/UtilityInvestLibrary.jar
+[jar.uil]: https://bitbucket.org/Quar/uil.tml/downloads/UtilityInvestLibrary.jar
 
 [uil.sysview]: /Quar/uil.tml/wiki/images/uil.systemview.png
 [icn.setup]: /Quar/uil.tml/wiki/images/icn.setup.png
