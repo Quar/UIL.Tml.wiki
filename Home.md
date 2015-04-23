@@ -1,8 +1,10 @@
+![Utility Investment Library System View][uil.sysview]
+
 <div align="center"> <a href="#Welcome">Welcome</a> | <a href="#KeyFeatures">Key Features</a> | <a href="#QuickNavigation">Quick Navigation</a> | <a href="DownloadUIL">Download UIL</a> | <a href="StayinTouch">Stay in Touch</a> </div>
 
 -----
 
-![Utility Investment Library System View][uil.sysview]
+
 
 <a name="Welcome"/>
 ## Welcome
