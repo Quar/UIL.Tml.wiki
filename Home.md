@@ -1,13 +1,6 @@
-**Table of Content**
+<div align="center"> <a href="#Welcome">Welcome</a> | <a href="#Key Features">Key Features</a> | <a href="#Quick Navigation">Quick Navigation</a> | <a href="Download UIL">Download UIL</a> | <a href="Stay in Touch">Stay in Touch</a> </div>
 
-* <a href="#Welcome">Welcome</a>
-* <a href="#Key Features">Key Features</a>
-* <a href="#Quick Navigation">Quick Navigation</a>
-* <a href="Download UIL">Download UIL</a>
-* <a href="Stay in Touch">Stay in Touch</a>
-
------------
-
+-----
 
 ![Utility Investment Library System View][uil.sysview]
 
