@@ -1,12 +1,5 @@
-[(back to **Home**)](/Quar/uil.tml/wiki/Home)
-
-[(back to **Quick Start Guide**)](/Quar/uil.tml/wiki/pages/Quick%20Start%20Guide.md)
-
-** Table of Content **
-
-[TOC]
-
------------
+[(back to **Home**)](/Quar/uil.tml/wiki/Home)<br/>
+[(back to **Quick Start Guide**)](/Quar/UIL.Tml/wiki/Quick-Start-Guide)
 
 
 ## Download and Install

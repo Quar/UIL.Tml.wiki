@@ -3,7 +3,7 @@
 
 ![Role-playing overview][img.roleplaying.png]
 
-## Overview (the concept of role-playing)
+## Overview
 Decision making for electric utility expansion requires cooperation of peoples with different expertises, role-playing design and corresponding modulization of UIL allow users with different expertises work independently, therefore it provides parallelzation and modulization. At the end, it could use graphical user interface to demonstrate the model status, which helps discussion and knowledge transferring. 
 
 
@@ -12,6 +12,7 @@ Decision making for electric utility expansion requires cooperation of peoples w
 
 
 ## Role-playing Guide (perhaps construct as quick link to main index in "Documentations")
+
 
 #### As a Decision Maker (reviewer? commentator)
 [Role-playing Guide for decision maker]

@@ -1,12 +1,12 @@
 [(back to **Home**)](/Quar/uil.tml/wiki/Home)
 
-In this *Quick Start Guide*, we will start from absolute zero -- downloading and installing UIL, until having our first UIL model. Keep your seat belt fastened because all this will happen within only 15 minutes!
+In this *Quick Start Guide*, we will start from absolute zero -- downloading and installing UIL, until having our first UIL model. Keep your seat belt fastened! Because all this will happen within only 15 minutes!
 
 
 ## Download and Install
 
 1. Utility Investment Library (UIL) requires a runnable [AnyLogic][ext.anylogic] (Version >= 7.1.2) to work, you can [download AnyLogic Personal Learning Edition][url.anylogic] for free and use it with UIL. For those new to AnyLogic, check our [AnyLogic 101][wiki.anylogic101] to get started.
-2. Download [Utility Investment Library (UIL)][jar.uil]
+2. Download [Utility Investment Library (UIL)][jar.uil].
 3. Open AnyLogic and follow the animation to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
 
     ![(How to Install)][gif.howtoinstall]
@@ -14,10 +14,10 @@ In this *Quick Start Guide*, we will start from absolute zero -- downloading and
 
 ## Whet Your Appetite -- An Example
 
-1. [Download the Sample Model][wiki.samples.sample] and unzip.
+1. [Download the Sample Model][wiki.samples.example] and unzip.
 2. Load the model *UIL_Sample.alp* into AnyLogic (for Windows users, simply double-click the model file; for Mac/Linux users, press 'Command-O' and open the file via file chooser)
 3. Right click ![*Simulation : Main*][img.quickstart.sim.png] and choose ![*Run*][img.quickstart.run.png] in the pop-up menu.
-4. Click ![*Run*][img.quickstart.run2.png] in the [presentation window][wiki.anylogic101]. Now simulation is running, UIL presents simulated utility investment scenario with a default speed of 250 times of the realtime. [You can pause, speed-up or slow-down the presentation for optimal observation][wiki.anylogic101].
+4. Click ![*Run*][img.quickstart.run2.png] in the [presentation window][wiki.anylogic101]. Now the simulation is running, UIL presents simulated utility investment scenario with a default speed of 250 times of the realtime. [You can pause, speed-up or slow-down the presentation for optimal observation][wiki.anylogic101].
 5. Here we may want to get the result as soon as possible, so we click ![*Toggle real/virtual time mode*][img.quickstart.vtime.png] to make our simulation "full speed ahead".
 
     ![(Result of the sample model)][img.quickstart.result.png]
@@ -69,13 +69,18 @@ In this *Quick Start Guide*, we will start from absolute zero -- downloading and
     | Est. Total Construction Time | 4 |
  
 10. To update estimations on economic evnvironment, let us change the *Escalation Rate -- Fuel* to another distribution:
-    - clear the current filled text
-    - from the menu bar, choose *Choose Probability Distribution*
+    - click the icon of thermal plant in canvas
+    - in properties palette, navigate to "Parameters - Setting"
+
+    ![(Parameter setting of Escalation Rate)][img.escratefuel.png]
+
+    - clear the current filled text of "Escalation Rate -- Fuel"
+    - from the menu bar, choose ![(Choose Probability Distribution)][img.chooseprobdistr.png]
     - we will now choose truncated normal distribution, with "min=-0.5, max=0.5, shift=0.1, stretch=0.2"
 
     ![(AnyLogic's wizard to choose probability distribution)][img.quickstart.probdist.png]
 
-11. [Download our improved sample][wiki.samples.sampleimproved] to double-check.
+11. [Download our improved example][wiki.samples.exampleimproved] to cross-check.
 
 
 ## What's next?
@@ -97,11 +102,13 @@ In this *Quick Start Guide*, we will start from absolute zero -- downloading and
 [img.quickstart.saveas.png]: /Quar/uil.tml/wiki/images/img.quickstart.saveas.png
 [img.quickstart.saveas2.png]: /Quar/uil.tml/wiki/images/img.quickstart.saveas2.png
 [img.quickstart.probdist.png]: /Quar/uil.tml/wiki/images/img.quickstart.probdist.png
+[img.escratefuel.png]: /Quar/uil.tml/wiki/images/img.escratefuel.png
+[img.chooseprobdistr.png]: /Quar/uil.tml/wiki/images/img.chooseprobdistr.png
 
 [wiki.anylogic101]: /Quar/uil.tml/wiki/pages/AnyLogic-101.md
 [wiki.setup.upgrade]: /Quar/uil.tml/wiki/pages/Setup-Guide.md#markdown-header-uninstall-uil
-[wiki.samples.sample]: /Quar/uil.tml/wiki/samples/UIL_Sample.zip
-[wiki.samples.sampleimproved]: /Quar/uil.tml/wiki/samples/UIL_Sample_Improved.zip
+[wiki.samples.example]: /Quar/uil.tml/wiki/samples/UIL_Example.zip
+[wiki.samples.exampleimproved]: /Quar/uil.tml/wiki/samples/UIL_Example_Improved.zip
 [wiki.doc]: /Quar/uil.tml/wiki/pages/Documentations.md
 
 
