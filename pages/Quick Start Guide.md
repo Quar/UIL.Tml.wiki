@@ -6,7 +6,7 @@ In this *Quick Start Guide*, we will start from absolute zero -- downloading and
 ## Download and Install
 
 1. Utility Investment Library (UIL) requires a runnable [AnyLogic][ext.anylogic] (Version >= 7.1.2) to work, you can [download AnyLogic Personal Learning Edition][url.anylogic] for free and use it with UIL. For those new to AnyLogic, check our [AnyLogic 101][wiki.anylogic101] to get started.
-2. [Download Utility Investment Library (UIL)][jar.uil]
+2. Download [Utility Investment Library (UIL)][jar.uil]
 3. Open AnyLogic and follow the animation to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
 
     ![(How to Install)][gif.howtoinstall]
@@ -98,8 +98,8 @@ In this *Quick Start Guide*, we will start from absolute zero -- downloading and
 [img.quickstart.saveas2.png]: /Quar/uil.tml/wiki/images/img.quickstart.saveas2.png
 [img.quickstart.probdist.png]: /Quar/uil.tml/wiki/images/img.quickstart.probdist.png
 
-[wiki.anylogic101]: /Quar/uil.tml/wiki/pages/AnyLogic%20101%20for%20UIL%20users.md
-[wiki.setup.upgrade]: /Quar/uil.tml/wiki/pages/Setup%20Guide.md#markdown-header-uninstall-uil
+[wiki.anylogic101]: /Quar/uil.tml/wiki/pages/AnyLogic-101.md
+[wiki.setup.upgrade]: /Quar/uil.tml/wiki/pages/Setup-Guide.md#markdown-header-uninstall-uil
 [wiki.samples.sample]: /Quar/uil.tml/wiki/samples/UIL_Sample.zip
 [wiki.samples.sampleimproved]: /Quar/uil.tml/wiki/samples/UIL_Sample_Improved.zip
 [wiki.doc]: /Quar/uil.tml/wiki/pages/Documentations.md

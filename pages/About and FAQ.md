@@ -1,10 +1,5 @@
 [(back to **Home**)](/Quar/uil.tml/wiki/Home)
-
-** Table of Content **
-
-[TOC]
-
------------
+[(back to **Quick Start Guide**)](/Quar/UIL.Tml/wiki/Quick-Start-Guide)
 
 
 ##### 1.
