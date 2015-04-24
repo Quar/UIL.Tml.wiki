@@ -1,0 +1,7 @@
+* [Home](https://github.com/Quar/UIL.Tml/wiki)
+* [Download and Install](https://github.com/Quar/UIL.Tml/wiki/Setup-Guide)
+* [Quick Start Guide](https://github.com/Quar/UIL.Tml/wiki/Quick-Start-Guide)
+* [Role playing](https://github.com/Quar/UIL.Tml/wiki/Role-playing)
+* [Documentations](https://github.com/Quar/UIL.Tml/wiki/Documentations)
+* [Case Studies](https://github.com/Netflix/Hystrix/wiki/Configuration)
+* [FAQ](https://github.com/Quar/UIL.Tml/wiki/About-and-FAQ)

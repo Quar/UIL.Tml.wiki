@@ -17,7 +17,7 @@
 
 the animation to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
 
-    ![How to Install][gif.howtoinstall]
+    ![(How to Install)][gif.howtoinstall]
 
 
 ## Whet Your Appetite -- An Example
@@ -113,7 +113,7 @@ the animation to install UIL, *if you have a previous version of UIL installed, 
 [wiki.doc]: /Quar/uil.tml/wiki/pages/Documentations.md
 
 
-[jar.uil]: /Quar/uil.tml/downloads/UtilityInvestLibrary.jar
+[jar.uil]: https://bitbucket.org/Quar/uil.tml/downloads/UtilityInvestLibrary.jar
 
 [url.anylogic]: http://www.anylogic.com/downloads
 

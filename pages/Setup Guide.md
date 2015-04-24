@@ -30,6 +30,6 @@ Before installing UIL, please ensure you have got AnyLogic (Version >= 7.1.2) ru
 
 
 [url.anylogic]: http://www.anylogic.com/downloads
-[jar.uil]: /Quar/uil.tml/downloads/UtilityInvestLibrary.jar
+[jar.uil]: https://bitbucket.org/Quar/uil.tml/downloads/UtilityInvestLibrary.jar
 [gif.howtoinstall]: /Quar/uil.tml/wiki/images/howtoinstall.gif
 [gif.howtouninstall]: /Quar/uil.tml/wiki/images/howtouninstall.gif

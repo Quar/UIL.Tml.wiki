@@ -31,4 +31,4 @@
 
 
 
-[wiki.setup]: /Quar/uil.tml/wiki/pages/Setup%20Guide.md
+[wiki.setup]: /Quar/uil.tml/wiki/Setup%20Guide.md

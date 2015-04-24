@@ -1,3 +1,7 @@
+<div align="center">
+    Utility Investment Library -- Templates Repository (UIL.Tml)
+</div>
+
 ![Utility Investment Library System View][uil.sysview]
 
 <div align="center">
@@ -76,9 +80,9 @@ Check out our [Issue Tracker][issuetracker] page to help up improve.
 [issuetracker]: /Quar/uil.tml/issues
 [issuetracker.new]: /Quar/uil.tml/issues/new
 
-[wiki.anylogic101]: /Quar/UIL.TML/wiki/AnyLogic-101
-[wiki.setup.install]: /Quar/UIL.TML/wiki/Setup-Guide#install-uil
-[wiki.setup.upgrade]: /Quar/UIL.TML/wiki/Setup-Guide#upgrade-uil
+[wiki.anylogic101]: /Quar/UIL.Tml/wiki/AnyLogic-101
+[wiki.setup.install]: /Quar/UIL.Tml/wiki/Setup-Guide#install-uil
+[wiki.setup.upgrade]: /Quar/UIL.Tml/wiki/Setup-Guide#upgrade-uil
 [wiki.quickstart]: /Quar/uil.tml/wiki/Quick-Start-Guide
 [wiki.role]: /Quar/uil.tml/wiki/Role-playing
 [wiki.doc]: /Quar/uil.tml/wiki/Documentations
