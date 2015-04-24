@@ -52,7 +52,7 @@ This level of complexity can be greatly reduced with UIL. Its role-playing desig
 Utility Investment Library (UIL) requires a runnable [AnyLogic][ext.anylogic] (Version >= 7.1.2) to work, for those new to AnyLogic, check our [AnyLogic 101][wiki.anylogic101] to get started.
 
 1. Download [AnyLogic Personal Learning Edition (PLE)][url.anylogic]
-2. Download [Utiilty Investment Library (UIL)][jar.uil]
+2. Download [Utility Investment Library (UIL)][jar.uil]
 3. Open AnyLogic and follow the [Setup Guide][wiki.setup.install] to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
 
 

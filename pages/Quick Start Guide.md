@@ -1,21 +1,13 @@
 [(back to **Home**)](/Quar/uil.tml/wiki/Home)
 
-** Table of Content **
+In this *Quick Start Guide*, we will start from absolute zero -- downloading and installing UIL, until having our first UIL model. Keep your seat belt fastened because all this will happen within only 15 minutes!
 
-[TOC]
-
------------
-
-
-*If you cannot see images, try to refresh the webpage, it will work!*
 
 ## Download and Install
 
-1. Utility Investment Library (UIL) requires a runnable [AnyLogic][url.anylogic] (Version >= 7.1.2) to work, for those new to AnyLogic, check our [AnyLogic 101][wiki.anylogic101] to get started.
-2. [Download Utiilty Investment Library (UIL)][jar.uil]
-3. Open AnyLogic and follow 
-
-the animation to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
+1. Utility Investment Library (UIL) requires a runnable [AnyLogic][ext.anylogic] (Version >= 7.1.2) to work, you can [download AnyLogic Personal Learning Edition][url.anylogic] for free and use it with UIL. For those new to AnyLogic, check our [AnyLogic 101][wiki.anylogic101] to get started.
+2. [Download Utility Investment Library (UIL)][jar.uil]
+3. Open AnyLogic and follow the animation to install UIL, *if you have a previous version of UIL installed, [remove it before install the lastest version][wiki.setup.upgrade]*.
 
     ![(How to Install)][gif.howtoinstall]
 
@@ -28,20 +20,20 @@ the animation to install UIL, *if you have a previous version of UIL installed, 
 4. Click ![*Run*][img.quickstart.run2.png] in the [presentation window][wiki.anylogic101]. Now simulation is running, UIL presents simulated utility investment scenario with a default speed of 250 times of the realtime. [You can pause, speed-up or slow-down the presentation for optimal observation][wiki.anylogic101].
 5. Here we may want to get the result as soon as possible, so we click ![*Toggle real/virtual time mode*][img.quickstart.vtime.png] to make our simulation "full speed ahead".
 
-    ![(Result of the sample mod el)][img.quickstart.result.png]
+    ![(Result of the sample model)][img.quickstart.result.png]
 
 6. Finally, let's stop the simulation ![(click the red square)][img.quickstart.stop.png], and close the presentation window.
 7. To view the generated output, we have to open the folder containing our model, and here is the shortcut: right click on the model, and then choose "Open Model Folder". 
 
     ![("Open Model Folder" shortcut)][img.quickstart.opendir.png]
 
-8. The newly generated Folder "*experiments*" contains simulation results ordered by simulation name. For example, under folder "Simulation", we have images captured visualizations and Excel spreadsheet recorded financial positions over time.
+8. The newly generated Folder "*experiments*" contains simulation results ordered by simulation name. For example, under folder "Simulation", we have images captured visualizations and financial reports exported in Excel spreadsheets.
 
 
-## Standing on The Shoulders of Dwarfs -- Let 's Improve The Sample
+## Standing on The Shoulders of Dwarfs -- Let's Improve The Example
 
-1. If you were wondering why "standing on the shoulders of darwfs", this simply because the sample in previous section is not a "giant" per se, with UIL we could produce [more powerful simulation models][wiki.doc]. But to get our feet wet, we will stand on the shoulders of dwarfs for now ...
-2. Let's create a new model based on the sample model by use "*Saving As*", to do so, right click on the model, and then choose "Save As ..." 
+1. If you were wondering why "standing on the shoulders of darwfs", this simply because the sample in previous section is not a "giant" per se, with UIL we could produce [more powerful simulation models][wiki.doc]. But to get your feet wet, we will stand on the shoulders of dwarfs for now ...
+2. Let's create a new model based on the sample model by using "*Saving As*", to do so, right click on the model, and then choose "Save As ..." 
 
     ![(Use "Save As" to create a new model based on current model)][img.quickstart.saveas.png]
 
